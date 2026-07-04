@@ -1,7 +1,7 @@
 Trying to make sense of [Stable Diffusion][1] through variation in the parameter space.
 ------
 
-The [Stable Diffusion][1] model has a complex interface, and this is largely a result of the model itself. An understanding of what happens to produce the images would be my first recommendation for getting a grasp on how the different parameters effect output. Unfortunately, that understanding doesn't make everything so clear. So, a good bit of experimentation is needed.
+The [Stable Diffusion][1] model has a complex interface, and this is largely a result of the model itself. An understanding of what happens to produce the images would be my first recommendation for getting a grasp on how the different parameters affect output. Unfortunately, that understanding doesn't make everything so clear. So, a good bit of experimentation is needed.
 
 This repository aims to accelerate the experimentation with some examples.
 

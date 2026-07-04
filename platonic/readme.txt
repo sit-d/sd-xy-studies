@@ -1,12 +1,12 @@
 Prompt:	platonic solids made of various materials
 Steps:	8,16,32,64,128,256,512
-DFG Scale:	3,5,7,11,13,17,19,23,29,31
+CFG Scale:	3,5,7,11,13,17,19,23,29,31
 
 
 For Exponential Samplers:
 
 Steps:	2,4,6,8,16,24,32,40,48,56,64
-DFG Scale:	3,5,7,11,13,17,19,23,29,31,37,41
+CFG Scale:	3,5,7,11,13,17,19,23,29,31,37,41
 
 
 
@@ -40,11 +40,11 @@ We can ask a number of questions about the results:
 	DPM2			13:17
 	Heun			13:17
 
-	* Karras		<uncorreclated with above>
+	* Karras		<uncorrelated with above>
 	DPM2 a		07:11
 	DPM2			08:31
 
-	* Karras		<uncorreclated with above>
+	* Karras		<uncorrelated with above>
 	DPM2 a		2:25:57	156 images
 	DPM2			2:15:10	156 images
 	LMS			?
